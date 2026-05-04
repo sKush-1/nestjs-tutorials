@@ -14,4 +14,6 @@ export class UserController {
   getWelcomeMessage(@Param('id') userId: number) {
     return this.userService.getWelcomeMessage(userId);
   }
+
+
 }
